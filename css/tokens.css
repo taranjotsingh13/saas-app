@@ -1,0 +1,259 @@
+/* ==========================================================================
+   SaaS Admin & Workspace — Vibrant Multi-Theme Design Tokens
+   Default Theme: Electric Cobalt (Deep Midnight Indigo + Ice White +
+   Electric Mint, Solar Coral, Royal Violet & Electric Orchid)
+   Alternate Presets: Sunset Berry & Emerald Lagoon
+   ========================================================================== */
+
+:root,
+:root[data-theme="cobalt-pop"] {
+  /* 1. Vibrant Core Palette — Electric Cobalt */
+  --soil: #0B1026;        /* Deep midnight indigo canvas; primary ink on light/accent surfaces */
+  --moss: #141D42;        /* Elevated sapphire-navy surface for sidebar, headers, dark cards */
+  --paper: #F7F9FF;       /* Crisp ice-porcelain card & active rail surface */
+  --sand: #E4EBFF;        /* Quiet cool periwinkle inset panel inside paper surfaces */
+  --bone: #F3F6FF;        /* High-contrast luminous ice-white ink on dark surfaces */
+  --chartreuse: #00F0A8;  /* Electric mint primary action CTA & active/nominal indicator */
+  --terracotta: #FF6640;  /* Vivid solar coral alert, peak & warning accent */
+  --lilac: #FFA8F0;       /* Electric orchid secondary accent & captions on violet panels */
+  --oxblood: #4318D1;     /* Vibrant royal violet surface wash & primary action fill on light */
+  --hairline: #2D3A73;    /* Crisp indigo 1px row/grid divider on dark surfaces */
+  --sub-footer: #080C1F;  /* Deepest midnight strip */
+  --muted: #7A8AD1;       /* Subdued periwinkle micro-text */
+
+  /* Hover & Semantic Tints */
+  --soil-hover: #101736;
+  --sand-hover: #D4E0FF;
+  --bone-row-hover: rgba(243, 246, 255, 0.06);
+  --bone-row-hover-strong: rgba(243, 246, 255, 0.10);
+  --paper-row-hover: rgba(11, 16, 38, 0.045);
+  --paper-row-selected: rgba(67, 24, 209, 0.10);
+  --paper-tint-soft: rgba(228, 235, 255, 0.62);
+  --accent-tint: rgba(0, 240, 168, 0.15);
+  --accent-tint-soft: rgba(0, 240, 168, 0.10);
+  --accent-border-soft: rgba(0, 240, 168, 0.48);
+  --warn-tint: rgba(255, 102, 64, 0.20);
+  --warn-tint-soft: rgba(255, 102, 64, 0.16);
+  --oxblood-stroke: rgba(255, 168, 240, 0.38);
+
+  /* Derived Ink & Stroke Tones */
+  --bone-soft: rgba(243, 246, 255, 0.78);
+  --bone-faint: rgba(243, 246, 255, 0.54);
+  --bone-stroke: rgba(243, 246, 255, 0.28);
+  --bone-divider-faint: rgba(243, 246, 255, 0.14);
+  --soil-soft: rgba(11, 16, 38, 0.72);
+  --soil-faint: rgba(11, 16, 38, 0.50);
+  --soil-stroke: rgba(11, 16, 38, 0.20);
+  --soil-border-soft: rgba(11, 16, 38, 0.14);
+  --soil-border-strong: rgba(11, 16, 38, 0.34);
+  --soil-track-hover: rgba(11, 16, 38, 0.14);
+  --paper-dot-ring: rgba(247, 249, 255, 0.62);
+  --scrim: rgba(6, 9, 24, 0.68);
+
+  /* Vibrant Data Visualization Tokens (high contrast on --paper) */
+  --chart-1: #4318D1;
+  --chart-2: #FF4D2E;
+  --chart-3: #00A878;
+  --chart-4: #E6007A;
+  --chart-5: #0084FF;
+  --chart-6: #F59E0B;
+  --chart-bar-primary: #4318D1;
+  --chart-bar-peak: #FF4D2E;
+  --chart-bar-secondary: #00A878;
+  --chart-p95: #FF4D2E;
+  --chart-p95-fill: rgba(255, 77, 46, 0.16);
+  --chart-p95-text: #D43013;
+  --chart-p50: #00A878;
+  --chart-p50-fill: rgba(0, 168, 120, 0.15);
+  --chart-p50-text: #007A57;
+  --chart-wh: #E6007A;
+  --chart-wh-fill: rgba(230, 0, 122, 0.13);
+  --chart-wh-text: #BE0064;
+  --chart-grid: rgba(11, 16, 38, 0.12);
+  --chart-axis: rgba(11, 16, 38, 0.28);
+  --chart-tick: rgba(11, 16, 38, 0.66);
+  --chart-guide: rgba(67, 24, 209, 0.38);
+
+  /* Surface-inherited semantic ink tokens */
+  --text-primary: var(--bone);
+  --text-secondary: var(--bone-soft);
+  --border-subtle: var(--hairline);
+
+  /* 2. Typography (Plus Jakarta Sans + Fraunces Accent + JetBrains Mono) */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Fraunces', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* 3. Layout & Rhythm */
+  --gutter: 28px;
+  --gap-surface: 32px;
+  --pad-card: 34px;
+  --header-h: 72px;
+  --sidebar-w: 276px;
+  --sidebar-collapsed-w: 78px;
+  --measure: 560px;
+  --reading-col: 680px;
+
+  /* 4. Uniform Card & Panel Radii */
+  --r-card: 20px;
+  --r-slab: 20px;
+  --r-callout: 20px;
+  --r-header: 0 0 20px 20px;
+  --r-pill: 9999px;
+
+  /* 5. Motion Grammar */
+  --ease-curtain: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-spring: cubic-bezier(0.41, 1.79, 0.64, 1);
+  --dur-curtain: 420ms;
+  --delay-curtain: 60ms;
+  --dur-spring: 300ms;
+  --dur-press: 150ms;
+  --dur-focus: 220ms;
+  --dur-colour: 220ms;
+  --stagger-step: 50ms;
+}
+
+/* ==========================================================================
+   Alternate Vibrant Theme Preset 2: Sunset Berry (Plum + Lemon Gold + Flamingo)
+   ========================================================================== */
+:root[data-theme="sunset-berry"] {
+  --soil: #1A0A2E;
+  --moss: #2B124A;
+  --paper: #FFF8FC;
+  --sand: #F5E3F3;
+  --bone: #FFF5FB;
+  --chartreuse: #FFE033;  /* Electric Citrus Gold */
+  --terracotta: #FF5470;  /* Vivid Flamingo Coral */
+  --lilac: #82F0FF;       /* Bright Cyan Aqua */
+  --oxblood: #BA0F6B;     /* Electric Berry Magenta */
+  --hairline: #4C2578;
+  --sub-footer: #130724;
+  --muted: #B68CD9;
+
+  --soil-hover: #230D3D;
+  --sand-hover: #ECCFEA;
+  --bone-row-hover: rgba(255, 245, 251, 0.06);
+  --bone-row-hover-strong: rgba(255, 245, 251, 0.11);
+  --paper-row-hover: rgba(26, 10, 46, 0.045);
+  --paper-row-selected: rgba(186, 15, 107, 0.10);
+  --paper-tint-soft: rgba(245, 227, 243, 0.65);
+  --accent-tint: rgba(255, 224, 51, 0.18);
+  --accent-tint-soft: rgba(255, 224, 51, 0.11);
+  --accent-border-soft: rgba(255, 224, 51, 0.52);
+  --warn-tint: rgba(255, 84, 112, 0.22);
+  --warn-tint-soft: rgba(255, 84, 112, 0.16);
+  --oxblood-stroke: rgba(130, 240, 255, 0.42);
+
+  --bone-soft: rgba(255, 245, 251, 0.78);
+  --bone-faint: rgba(255, 245, 251, 0.54);
+  --bone-stroke: rgba(255, 245, 251, 0.28);
+  --bone-divider-faint: rgba(255, 245, 251, 0.15);
+  --soil-soft: rgba(26, 10, 46, 0.72);
+  --soil-faint: rgba(26, 10, 46, 0.50);
+  --soil-stroke: rgba(26, 10, 46, 0.20);
+  --soil-border-soft: rgba(26, 10, 46, 0.14);
+  --soil-border-strong: rgba(26, 10, 46, 0.34);
+  --soil-track-hover: rgba(26, 10, 46, 0.14);
+  --paper-dot-ring: rgba(255, 248, 252, 0.65);
+  --scrim: rgba(16, 4, 28, 0.68);
+
+  --chart-1: #BA0F6B;
+  --chart-2: #FF5470;
+  --chart-3: #6D28D9;
+  --chart-4: #00A3C4;
+  --chart-5: #F59E0B;
+  --chart-6: #10B981;
+  --chart-bar-primary: #BA0F6B;
+  --chart-bar-peak: #FF5470;
+  --chart-bar-secondary: #6D28D9;
+  --chart-p95: #FF385C;
+  --chart-p95-fill: rgba(255, 56, 92, 0.16);
+  --chart-p95-text: #D11B40;
+  --chart-p50: #0095B6;
+  --chart-p50-fill: rgba(0, 149, 182, 0.15);
+  --chart-p50-text: #00738F;
+  --chart-wh: #6D28D9;
+  --chart-wh-fill: rgba(109, 40, 217, 0.14);
+  --chart-wh-text: #5B21B6;
+  --chart-grid: rgba(26, 10, 46, 0.12);
+  --chart-axis: rgba(26, 10, 46, 0.28);
+  --chart-tick: rgba(26, 10, 46, 0.66);
+  --chart-guide: rgba(186, 15, 107, 0.38);
+}
+
+/* ==========================================================================
+   Alternate Vibrant Theme Preset 3: Emerald Lagoon (Teal + Acid Lime + Tangerine)
+   ========================================================================== */
+:root[data-theme="emerald-lagoon"] {
+  --soil: #061D24;
+  --moss: #0D313B;
+  --paper: #F4FFFD;
+  --sand: #DAF7F2;
+  --bone: #EEFFFC;
+  --chartreuse: #A8FF35;  /* Electric Acid Lime */
+  --terracotta: #FF7A29;  /* Vivid Solar Tangerine */
+  --lilac: #FFB3DC;       /* Vibrant Bubblegum Pink */
+  --oxblood: #0044B8;     /* Electric Ocean Cobalt */
+  --hairline: #1E5463;
+  --sub-footer: #04151A;
+  --muted: #6BB4C4;
+
+  --soil-hover: #09262E;
+  --sand-hover: #C4F0E8;
+  --bone-row-hover: rgba(238, 255, 252, 0.06);
+  --bone-row-hover-strong: rgba(238, 255, 252, 0.10);
+  --paper-row-hover: rgba(6, 29, 36, 0.045);
+  --paper-row-selected: rgba(0, 68, 184, 0.10);
+  --paper-tint-soft: rgba(218, 247, 242, 0.65);
+  --accent-tint: rgba(168, 255, 53, 0.16);
+  --accent-tint-soft: rgba(168, 255, 53, 0.10);
+  --accent-border-soft: rgba(168, 255, 53, 0.50);
+  --warn-tint: rgba(255, 122, 41, 0.22);
+  --warn-tint-soft: rgba(255, 122, 41, 0.16);
+  --oxblood-stroke: rgba(255, 179, 220, 0.42);
+
+  --bone-soft: rgba(238, 255, 252, 0.78);
+  --bone-faint: rgba(238, 255, 252, 0.54);
+  --bone-stroke: rgba(238, 255, 252, 0.28);
+  --bone-divider-faint: rgba(238, 255, 252, 0.15);
+  --soil-soft: rgba(6, 29, 36, 0.72);
+  --soil-faint: rgba(6, 29, 36, 0.50);
+  --soil-stroke: rgba(6, 29, 36, 0.20);
+  --soil-border-soft: rgba(6, 29, 36, 0.14);
+  --soil-border-strong: rgba(6, 29, 36, 0.34);
+  --soil-track-hover: rgba(6, 29, 36, 0.14);
+  --paper-dot-ring: rgba(244, 255, 253, 0.65);
+  --scrim: rgba(3, 16, 20, 0.68);
+
+  --chart-1: #0044B8;
+  --chart-2: #FF6B1A;
+  --chart-3: #009B72;
+  --chart-4: #D91C8A;
+  --chart-5: #0EA5E9;
+  --chart-6: #7C3AED;
+  --chart-bar-primary: #0044B8;
+  --chart-bar-peak: #FF6B1A;
+  --chart-bar-secondary: #009B72;
+  --chart-p95: #FF6B1A;
+  --chart-p95-fill: rgba(255, 107, 26, 0.16);
+  --chart-p95-text: #CC4B00;
+  --chart-p50: #009B72;
+  --chart-p50-fill: rgba(0, 155, 114, 0.15);
+  --chart-p50-text: #007556;
+  --chart-wh: #D91C8A;
+  --chart-wh-fill: rgba(217, 28, 138, 0.14);
+  --chart-wh-text: #B0126E;
+  --chart-grid: rgba(6, 29, 36, 0.12);
+  --chart-axis: rgba(6, 29, 36, 0.28);
+  --chart-tick: rgba(6, 29, 36, 0.66);
+  --chart-guide: rgba(0, 68, 184, 0.38);
+}
+
+@media (max-width: 768px) {
+  :root {
+    --gutter: 16px;
+    --gap-surface: 24px;
+    --pad-card: 22px;
+    --header-h: 60px;
+  }
+}
